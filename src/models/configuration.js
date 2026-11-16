@@ -130,7 +130,7 @@ export const schema = z.object({
   contentMarginTopBottom: urlSafe(z.coerce.number()).default(20),
   extraBindingMargin: urlSafe(z.coerce.number()).default(0),
   inkDetectDpi: urlSafe(z.coerce.number()).default(100),
-  inkDetectSampleCount: urlSafe(z.coerce.number()).default(25),
+  inkDetectSampleCount: urlSafe(z.coerce.number()).default(100),
 });
 
 /** @typedef {z.infer<typeof schema>} Configuration */

@@ -22,7 +22,7 @@ const DEFAULT_OPTIONS = {
   /** Rasterisation resolution. 100dpi is plenty to find an edge within half a point. */
   dpi: 100,
   /** Maximum number of pages to rasterise. Pages are sampled evenly across the document. */
-  sampleCount: 25,
+  sampleCount: 100,
   /** A channel value at or above this counts as "paper", below it counts as ink. */
   threshold: 250,
   /** Drop isolated specks of ink before measuring. Worth leaving on for scans. */

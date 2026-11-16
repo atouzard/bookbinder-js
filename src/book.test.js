@@ -36,7 +36,7 @@ describe('Book model', () => {
       marginTopBottom: mmToPt(20),
       extraGutter: 0,
       dpi: 100,
-      sampleCount: 25,
+      sampleCount: 100,
     },
     orderedpages: [],
     rearrangedpages: [],

@@ -42,7 +42,7 @@ export const testCases = {
       contentMarginTopBottom: 20,
       extraBindingMargin: 0,
       inkDetectDpi: 100,
-      inkDetectSampleCount: 25,
+      inkDetectSampleCount: 100,
     },
   },
   folio_rtl: {
@@ -88,7 +88,7 @@ export const testCases = {
       contentMarginTopBottom: 20,
       extraBindingMargin: 0,
       inkDetectDpi: 100,
-      inkDetectSampleCount: 25,
+      inkDetectSampleCount: 100,
     },
   },
   page_numbers_octavo_with_margin: {
@@ -133,7 +133,7 @@ export const testCases = {
       contentMarginTopBottom: 20,
       extraBindingMargin: 0,
       inkDetectDpi: 100,
-      inkDetectSampleCount: 25,
+      inkDetectSampleCount: 100,
     },
   },
   page_numbers_signature_with_sewing_and_margin: {
@@ -178,7 +178,7 @@ export const testCases = {
       contentMarginTopBottom: 20,
       extraBindingMargin: 0,
       inkDetectDpi: 100,
-      inkDetectSampleCount: 25,
+      inkDetectSampleCount: 100,
     },
   },
   duplex_folio_rotate: {
@@ -224,7 +224,7 @@ export const testCases = {
       contentMarginTopBottom: 20,
       extraBindingMargin: 0,
       inkDetectDpi: 100,
-      inkDetectSampleCount: 25,
+      inkDetectSampleCount: 100,
     },
   },
   autofit_trim_folio: {
@@ -273,7 +273,7 @@ export const testCases = {
       contentMarginTopBottom: 20,
       extraBindingMargin: 0,
       inkDetectDpi: 100,
-      inkDetectSampleCount: 25,
+      inkDetectSampleCount: 100,
     },
   },
 };

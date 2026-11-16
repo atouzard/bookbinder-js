@@ -213,6 +213,18 @@ export function renderWacky() {
   });
 }
 
+/**
+ * Opens every collapsed `details` an element is nested in, so it is actually on
+ * screen rather than merely present in the DOM.
+ *
+ * @param {Element|null} el
+ */
+function revealElement(el) {
+  for (let node = el; node; node = node.parentElement) {
+    if (node.tagName === 'DETAILS') node.open = true;
+  }
+}
+
 /** Writes a preset's dimensions into the trim size inputs. */
 function applyTrimPreset(key) {
   const preset = TRIM_SIZE_PRESETS[key];
@@ -475,6 +487,19 @@ export function renderFormFromSettings(configuration) {
   // Set radio options
   document.querySelector(`input[name="sig_format"][value="${configuration.sigFormat}"]`).checked =
     true;
+
+  // A format tucked inside the wacky subsection would otherwise be invisible, so
+  // reveal it - every ancestor, since opening that subsection alone leaves it
+  // buried in a still-closed Signature Format. Asking whether it sits in there
+  // beats listing the wacky formats again. The ordinary formats need nothing:
+  // they are the default, and the collapsed heading still names the section.
+  // Only on load; re-running this per change would stop the user closing them.
+  const selectedFormat = document.querySelector(
+    `input[name="sig_format"][value="${configuration.sigFormat}"]`
+  );
+  if (selectedFormat && selectedFormat.closest('#wacky_layouts_details')) {
+    revealElement(selectedFormat);
+  }
   document.querySelector(
     `input[name="wacky_spacing"][value="${configuration.wackySpacing}"]`
   ).checked = true;
